@@ -1,0 +1,14 @@
+# 用户数据
+config.json
+data/
+screenshots/
+hotkey.log
+
+# 构建产物
+build/
+dist/
+__pycache__/
+*.pyc
+
+# 旧 spec（已更名 AnchorCS）
+CS2_Props_Manager.spec
